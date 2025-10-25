@@ -1,0 +1,175 @@
+body {
+    font-family: "Lora", serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    display: flex;
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: #fff;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar {
+    width: 30%;
+    background-color: #2c3e50; /* Um tom mais escuro e clássico */
+    color: #ecf0f1;
+    padding: 30px 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.sidebar h2 {
+    color: #f39c12; /* Cor de destaque amarela/dourada */
+    font-family: "Playfair Display", serif;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+.sidebar img {
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 25px;
+    border: 3px solid #f39c12;
+}
+
+.sidebar p {
+    margin-bottom: 10px;
+    font-size: 0.95em;
+}
+
+.sidebar .contact-info p {
+    font-size: 0.9em;
+    word-wrap: break-word; /* Para evitar quebra de layout com emails longos */
+}
+
+.main-content {
+    width: 70%;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.header {
+    background-color: #f39c12;
+    color: #2c3e50;
+    padding: 25px 30px;
+    margin: -30px -30px 30px -30px; /* Ajusta para a borda do main-content */
+    text-align: right;
+}
+
+.header h1 {
+    font-family: "Playfair Display", serif;
+    margin: 0;
+    font-size: 2.5em;
+    line-height: 1.1;
+}
+
+.header h3 {
+    font-family: "Playfair Display", serif;
+    margin: 5px 0 0;
+    font-size: 1.2em;
+    font-weight: normal;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+section h2 {
+    font-family: "Playfair Display", serif;
+    color: #2c3e50;
+    border-bottom: 2px solid #f39c12;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    font-size: 1.6em;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 20px;
+}
+
+ul li:before {
+    content: "•";
+    color: #f39c12;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.experience-item {
+    margin-bottom: 25px;
+}
+
+.experience-item h3 {
+    margin: 0 0 5px 0;
+    color: #2c3e50;
+    font-size: 1.2em;
+}
+
+.experience-item p.role-date {
+    font-style: italic;
+    font-size: 0.95em;
+    color: #555;
+    margin: 0 0 10px 0;
+}
+
+.experience-item ul {
+    margin-top: 5px;
+}
+
+/* Estilos específicos para Machado de Assis */
+.idade,
+.estado-civil {
+    font-size: 0.9em;
+    margin-top: -15px; /* Ajuste para subir um pouco */
+    margin-bottom: 20px;
+}
+
+.apresentacao p {
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+.apresentacao p:first-of-type::first-letter {
+    font-family: "Playfair Display", serif;
+    font-size: 3em;
+    line-height: 1;
+    float: left;
+    margin-right: 8px;
+    color: #f39c12;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        margin: 20px;
+    }
+    .sidebar,
+    .main-content {
+        width: 100%;
+        padding: 20px;
+    }
+    .header {
+        margin: -20px -20px 20px -20px;
+        text-align: center;
+    }
+    .sidebar img {
+        width: 120px;
+        height: 160px;
+    }
+}
